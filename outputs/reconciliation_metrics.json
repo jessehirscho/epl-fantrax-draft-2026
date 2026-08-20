@@ -1,0 +1,8 @@
+{
+  "matched_players": 103,
+  "pearson_correlation": 0.988,
+  "mean_absolute_error_points": 25.04,
+  "mean_captured_fantrax_points": 341.77,
+  "mean_partial_opta_reconstruction_points": 316.75,
+  "interpretation": "The Opta-backed reconstruction preserves player ordering well but systematically omits some Fantrax categories. Use it as a secondary rank signal, not an exact projected total."
+}

@@ -1,0 +1,10 @@
+# League-specific source data (Fantrax rosters, draft order, scraped Opta pulls).
+# Regenerate locally — see README.
+data/
+
+# Live draft state written by live_server.py
+outputs/live_state.json
+
+__pycache__/
+*.pyc
+.DS_Store
