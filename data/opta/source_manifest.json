@@ -1,0 +1,37 @@
+{
+  "created_at_utc": "2026-08-19T11:08:58.784555+00:00",
+  "source_file": "/Users/jesse/fantrax-draft-2026/data/sol/opta/players_2025_26.json",
+  "source": "Public, undocumented Premier League website endpoint (Opta-backed), not the licensed Stats Perform API.",
+  "competition_id": 8,
+  "season_id": 2025,
+  "season": "2025/26",
+  "rows": 537,
+  "mapping": {
+    "minutes": "timePlayed",
+    "appearances": "appearances",
+    "starts": "starts",
+    "goals": "goals",
+    "assists_total": "goalAssists",
+    "clean_sheets": "cleanSheets",
+    "key_passes_assists_on_shots": "keyPassesAttemptAssists",
+    "accurate_crosses_no_corners": "successfulCrossesOpenPlay",
+    "aerials_won": "aerialDuelsWon",
+    "tackles_won": "tacklesWon",
+    "tackles_total": "totalTackles",
+    "interceptions": "interceptions",
+    "shots_on_target": "shotsOnTargetIncGoals",
+    "shots_total": "totalShots",
+    "fouls_suffered": "totalFoulsWon",
+    "dispossessed": "totalLossesOfPossession",
+    "blocked_shots": "blockedShots",
+    "shots_blocked": "blocks",
+    "yellow_cards": "yellowCards",
+    "red_cards": "totalRedCards"
+  },
+  "fields_not_directly_available": [
+    "Fantrax player IDs and eligibility",
+    "Fantrax's definitive scoring feed and corrections",
+    "separate true dispossession event definition (using totalLossesOfPossession as proxy)"
+  ],
+  "usage": "Historical baseline for personal draft analysis only; reconcile player IDs and totals against Fantrax before use."
+}
