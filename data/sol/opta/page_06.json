@@ -1,0 +1,1837 @@
+{
+  "pagination": {
+    "_limit": 100,
+    "_prev": "eyJjb21wZXRpdGlvbl9pZCI6ICI4IiwgInBsYXllcl9pZCI6ICI1OTAwMzkiLCAic2Vhc29uX2lkIjogIjIwMjUifV9feyJfbGkiOiBbMjUuMF19",
+    "_next": null
+  },
+  "data": [
+    {
+      "playerMetadata": {
+        "currentTeam": {
+          "name": "Manchester City",
+          "id": "43",
+          "shortName": "Man City"
+        },
+        "firstName": "Divine",
+        "lastName": "Mukasa",
+        "country": {
+          "isoCode": "GB-ENG",
+          "country": "England",
+          "demonym": "English"
+        },
+        "name": "Divine Mukasa",
+        "id": "590039",
+        "position": "Midfielder"
+      },
+      "stats": {
+        "duelsLost": 6.0,
+        "keyPassesAttemptAssists": 2.0,
+        "totalRedCards": 0.0,
+        "groundDuelsLost": 4.0,
+        "rightsidePasses": 2.0,
+        "winningGoal": 0.0,
+        "duels": 6.0,
+        "forwardPasses": 6.0,
+        "recoveries": 1.0,
+        "appearances": 2.0,
+        "throughBalls": 1.0,
+        "unsuccessfulShortPasses": 1.0,
+        "gamesPlayed": 2.0,
+        "successfulLayoffs": 2.0,
+        "successfulPassesOppositionHalf": 15.0,
+        "totalUnsuccessfulPassesExclCrossesAndCorners": 1.0,
+        "totalPasses": 19.0,
+        "timesTackled": 2.0,
+        "groundDuels": 4.0,
+        "straightRedCards": 0.0,
+        "openPlayPasses": 19.0,
+        "cornersWon": 1.0,
+        "substituteOn": 2.0,
+        "totalLossesOfPossession": 4.0,
+        "aerialDuels": 2.0,
+        "leftsidePasses": 6.0,
+        "totalFoulsConceded": 1.0,
+        "backwardPasses": 5.0,
+        "timePlayed": 25.0,
+        "touches": 23.0,
+        "aerialDuelsLost": 2.0,
+        "successfulPassesOwnHalf": 3.0,
+        "successfulShortPasses": 18.0,
+        "totalTouchesInOppositionBox": 2.0,
+        "yellowCards": 0.0
+      }
+    },
+    {
+      "playerMetadata": {
+        "currentTeam": {
+          "name": "Aston Villa",
+          "id": "7",
+          "shortName": "Aston Villa"
+        },
+        "firstName": "George",
+        "lastName": "Hemmings",
+        "country": {
+          "isoCode": "GB-ENG",
+          "country": "England",
+          "demonym": "English"
+        },
+        "name": "George Hemmings",
+        "id": "577285",
+        "position": "Midfielder"
+      },
+      "stats": {
+        "duelsLost": 1.0,
+        "totalRedCards": 0.0,
+        "groundDuelsLost": 1.0,
+        "rightsidePasses": 9.0,
+        "blockedShots": 1.0,
+        "winningGoal": 0.0,
+        "duels": 1.0,
+        "forwardPasses": 1.0,
+        "recoveries": 1.0,
+        "appearances": 2.0,
+        "gamesPlayed": 2.0,
+        "successfulPassesOppositionHalf": 12.0,
+        "totalPasses": 17.0,
+        "groundDuels": 1.0,
+        "straightRedCards": 0.0,
+        "openPlayPasses": 17.0,
+        "substituteOn": 2.0,
+        "leftsidePasses": 5.0,
+        "totalFoulsConceded": 1.0,
+        "successfulLongPasses": 1.0,
+        "backwardPasses": 2.0,
+        "timePlayed": 25.0,
+        "touches": 20.0,
+        "successfulPassesOwnHalf": 5.0,
+        "successfulShortPasses": 16.0,
+        "foulAttemptedTackle": 1.0,
+        "yellowCards": 0.0
+      }
+    },
+    {
+      "playerMetadata": {
+        "currentTeam": {
+          "name": "Wolverhampton Wanderers",
+          "id": "39",
+          "shortName": "Wolves"
+        },
+        "firstName": "Tawanda",
+        "lastName": "Chirewa",
+        "country": {
+          "isoCode": "ZW",
+          "country": "Zimbabwe",
+          "demonym": null
+        },
+        "name": "Tawanda Chirewa",
+        "id": "497606",
+        "position": "Forward"
+      },
+      "stats": {
+        "duelsLost": 4.0,
+        "totalClearances": 1.0,
+        "totalRedCards": 0.0,
+        "groundDuelsLost": 3.0,
+        "totalFoulsWon": 1.0,
+        "winningGoal": 0.0,
+        "overruns": 1.0,
+        "duels": 8.0,
+        "recoveries": 2.0,
+        "appearances": 2.0,
+        "totalTackles": 3.0,
+        "gamesPlayed": 2.0,
+        "tacklesLost": 3.0,
+        "successfulPassesOppositionHalf": 2.0,
+        "totalPasses": 3.0,
+        "groundDuels": 7.0,
+        "straightRedCards": 0.0,
+        "openPlayPasses": 3.0,
+        "substituteOn": 2.0,
+        "totalLossesOfPossession": 2.0,
+        "aerialDuels": 1.0,
+        "leftsidePasses": 3.0,
+        "totalFoulsConceded": 3.0,
+        "timePlayed": 25.0,
+        "touches": 10.0,
+        "aerialDuelsLost": 1.0,
+        "duelsWon": 4.0,
+        "groundDuelsWon": 4.0,
+        "successfulPassesOwnHalf": 1.0,
+        "successfulShortPasses": 3.0,
+        "foulAttemptedTackle": 1.0,
+        "yellowCards": 0.0
+      }
+    },
+    {
+      "playerMetadata": {
+        "currentTeam": {
+          "name": "Liverpool",
+          "id": "14",
+          "shortName": "Liverpool"
+        },
+        "firstName": "Trey",
+        "lastName": "Nyoni",
+        "country": {
+          "isoCode": "GB-ENG",
+          "country": "England",
+          "demonym": "English"
+        },
+        "name": "Trey Nyoni",
+        "id": "591386",
+        "position": "Midfielder"
+      },
+      "stats": {
+        "duelsLost": 4.0,
+        "keyPassesAttemptAssists": 1.0,
+        "goalsConceded": 1.0,
+        "totalRedCards": 0.0,
+        "groundDuelsLost": 4.0,
+        "rightsidePasses": 6.0,
+        "winningGoal": 0.0,
+        "duels": 5.0,
+        "putthroughBlockedDistributionWon": 3.0,
+        "forwardPasses": 7.0,
+        "recoveries": 4.0,
+        "appearances": 6.0,
+        "totalTackles": 1.0,
+        "totalShots": 1.0,
+        "unsuccessfulShortPasses": 1.0,
+        "gamesPlayed": 6.0,
+        "tacklesLost": 1.0,
+        "successfulLayoffs": 1.0,
+        "unsuccessfulDribbles": 1.0,
+        "successfulPassesOppositionHalf": 13.0,
+        "goalsConcededInsideBox": 1.0,
+        "totalUnsuccessfulPassesExclCrossesAndCorners": 2.0,
+        "totalPasses": 22.0,
+        "offsides": 1.0,
+        "timesTackled": 2.0,
+        "groundDuels": 5.0,
+        "straightRedCards": 0.0,
+        "openPlayPasses": 22.0,
+        "shotsOffTargetIncWoodwork": 1.0,
+        "substituteOn": 6.0,
+        "totalLossesOfPossession": 4.0,
+        "leftsidePasses": 5.0,
+        "totalFoulsConceded": 1.0,
+        "backwardPasses": 4.0,
+        "timePlayed": 21.0,
+        "touches": 30.0,
+        "unsuccessfulLayoffs": 1.0,
+        "duelsWon": 1.0,
+        "putthroughBlockedDistribution": 3.0,
+        "groundDuelsWon": 1.0,
+        "unsuccessfulLaunches": 1.0,
+        "successfulPassesOwnHalf": 7.0,
+        "successfulShortPasses": 20.0,
+        "foulAttemptedTackle": 1.0,
+        "totalTouchesInOppositionBox": 1.0,
+        "yellowCards": 0.0,
+        "unsuccessfulLongPasses": 1.0,
+        "unsuccessfulPassesOwnHalf": 1.0
+      }
+    },
+    {
+      "playerMetadata": {
+        "currentTeam": {
+          "name": "Everton",
+          "id": "11",
+          "shortName": "Everton"
+        },
+        "firstName": "S\u00e9amus",
+        "lastName": "Coleman",
+        "country": {
+          "isoCode": "IE",
+          "country": "Ireland",
+          "demonym": "Irish"
+        },
+        "name": "S\u00e9amus Coleman",
+        "id": "59949",
+        "position": "Defender"
+      },
+      "stats": {
+        "duelsLost": 1.0,
+        "keyPassesAttemptAssists": 1.0,
+        "successfulCrossesOpenPlay": 2.0,
+        "totalClearances": 2.0,
+        "goalsConceded": 1.0,
+        "totalRedCards": 0.0,
+        "groundDuelsLost": 1.0,
+        "rightsidePasses": 1.0,
+        "totalFoulsWon": 1.0,
+        "winningGoal": 0.0,
+        "duels": 3.0,
+        "forwardPasses": 8.0,
+        "recoveries": 2.0,
+        "appearances": 5.0,
+        "gamesPlayed": 5.0,
+        "successfulPassesOppositionHalf": 13.0,
+        "starts": 1.0,
+        "goalsConcededInsideBox": 1.0,
+        "unsuccessfulCrossesAndCorners": 1.0,
+        "unsuccessfulCrossesOpenPlay": 1.0,
+        "totalPasses": 18.0,
+        "groundDuels": 2.0,
+        "aerialDuelsWon": 1.0,
+        "straightRedCards": 0.0,
+        "openPlayPasses": 18.0,
+        "substituteOn": 4.0,
+        "totalLossesOfPossession": 1.0,
+        "aerialDuels": 1.0,
+        "leftsidePasses": 6.0,
+        "successfulLongPasses": 1.0,
+        "backwardPasses": 3.0,
+        "successfulCrossesAndCorners": 2.0,
+        "timePlayed": 20.0,
+        "touches": 26.0,
+        "duelsWon": 2.0,
+        "throwInsToOwnPlayer": 1.0,
+        "substituteOff": 1.0,
+        "groundDuelsWon": 1.0,
+        "successfulPassesOwnHalf": 7.0,
+        "successfulShortPasses": 17.0,
+        "yellowCards": 0.0
+      }
+    },
+    {
+      "playerMetadata": {
+        "currentTeam": {
+          "name": "Newcastle United",
+          "id": "4",
+          "shortName": "Newcastle"
+        },
+        "firstName": "Jamaal",
+        "lastName": "Lascelles",
+        "country": {
+          "isoCode": "GB-ENG",
+          "country": "England",
+          "demonym": "English"
+        },
+        "name": "Jamaal Lascelles",
+        "id": "101148",
+        "position": "Defender"
+      },
+      "stats": {
+        "duelsLost": 1.0,
+        "totalClearances": 4.0,
+        "goalsConceded": 2.0,
+        "totalRedCards": 0.0,
+        "rightsidePasses": 3.0,
+        "blockedShots": 1.0,
+        "winningGoal": 0.0,
+        "duels": 1.0,
+        "forwardPasses": 2.0,
+        "appearances": 2.0,
+        "unsuccessfulShortPasses": 1.0,
+        "gamesPlayed": 2.0,
+        "goalsConcededInsideBox": 2.0,
+        "totalUnsuccessfulPassesExclCrossesAndCorners": 2.0,
+        "totalPasses": 8.0,
+        "aerialDuelsWon": 1.0,
+        "straightRedCards": 0.0,
+        "openPlayPasses": 8.0,
+        "substituteOn": 2.0,
+        "totalLossesOfPossession": 2.0,
+        "blocks": 1.0,
+        "aerialDuels": 1.0,
+        "leftsidePasses": 1.0,
+        "backwardPasses": 2.0,
+        "timePlayed": 19.0,
+        "touches": 14.0,
+        "aerialDuelsLost": 1.0,
+        "duelsWon": 1.0,
+        "unsuccessfulLaunches": 1.0,
+        "successfulPassesOwnHalf": 6.0,
+        "successfulShortPasses": 6.0,
+        "totalTouchesInOppositionBox": 2.0,
+        "yellowCards": 0.0,
+        "unsuccessfulLongPasses": 1.0
+      }
+    },
+    {
+      "playerMetadata": {
+        "currentTeam": {
+          "name": "Manchester United",
+          "id": "1",
+          "shortName": "Man Utd"
+        },
+        "firstName": "Tyler",
+        "lastName": "Fletcher",
+        "country": {
+          "isoCode": "GB-SCT",
+          "country": "Scotland",
+          "demonym": "Scottish"
+        },
+        "name": "Tyler Fletcher",
+        "id": "519913",
+        "position": "Midfielder",
+        "knownName": "Tyler Fletcher"
+      },
+      "stats": {
+        "straightRedCards": 0.0,
+        "openPlayPasses": 19.0,
+        "substituteOn": 2.0,
+        "totalLossesOfPossession": 1.0,
+        "totalRedCards": 0.0,
+        "rightsidePasses": 7.0,
+        "winningGoal": 0.0,
+        "leftsidePasses": 6.0,
+        "forwardPasses": 2.0,
+        "recoveries": 2.0,
+        "backwardPasses": 4.0,
+        "appearances": 2.0,
+        "timePlayed": 17.0,
+        "touches": 20.0,
+        "gamesPlayed": 2.0,
+        "successfulLayoffs": 1.0,
+        "successfulPassesOwnHalf": 5.0,
+        "successfulShortPasses": 18.0,
+        "successfulPassesOppositionHalf": 13.0,
+        "totalUnsuccessfulPassesExclCrossesAndCorners": 1.0,
+        "totalPasses": 19.0,
+        "yellowCards": 0.0,
+        "unsuccessfulLongPasses": 1.0
+      }
+    },
+    {
+      "playerMetadata": {
+        "currentTeam": {
+          "name": "Wolverhampton Wanderers",
+          "id": "39",
+          "shortName": "Wolves"
+        },
+        "firstName": "Jerome",
+        "lastName": "Abbey",
+        "country": {
+          "isoCode": "GB-ENG",
+          "country": "England",
+          "demonym": "English"
+        },
+        "name": "Jerome Abbey",
+        "id": "685628",
+        "position": "Midfielder"
+      },
+      "stats": {
+        "duelsLost": 1.0,
+        "totalRedCards": 0.0,
+        "winningGoal": 0.0,
+        "duels": 3.0,
+        "putthroughBlockedDistributionWon": 1.0,
+        "forwardPasses": 5.0,
+        "appearances": 1.0,
+        "totalTackles": 1.0,
+        "unsuccessfulShortPasses": 2.0,
+        "gamesPlayed": 1.0,
+        "tacklesLost": 1.0,
+        "successfulPassesOppositionHalf": 1.0,
+        "totalUnsuccessfulPassesExclCrossesAndCorners": 4.0,
+        "totalPasses": 5.0,
+        "offsides": 1.0,
+        "groundDuels": 1.0,
+        "aerialDuelsWon": 2.0,
+        "straightRedCards": 0.0,
+        "openPlayPasses": 5.0,
+        "substituteOn": 1.0,
+        "totalLossesOfPossession": 4.0,
+        "aerialDuels": 2.0,
+        "interceptions": 1.0,
+        "timePlayed": 16.0,
+        "touches": 9.0,
+        "aerialDuelsLost": 1.0,
+        "duelsWon": 3.0,
+        "putthroughBlockedDistribution": 1.0,
+        "groundDuelsWon": 1.0,
+        "unsuccessfulLaunches": 2.0,
+        "successfulShortPasses": 1.0,
+        "yellowCards": 0.0,
+        "unsuccessfulLongPasses": 2.0
+      }
+    },
+    {
+      "playerMetadata": {
+        "currentTeam": {
+          "name": "Aston Villa",
+          "id": "7",
+          "shortName": "Aston Villa"
+        },
+        "firstName": "Bradley",
+        "lastName": "Burrowes",
+        "country": {
+          "isoCode": "GB-ENG",
+          "country": "England",
+          "demonym": "English"
+        },
+        "name": "Bradley Burrowes",
+        "id": "645618",
+        "position": "Midfielder"
+      },
+      "stats": {
+        "duelsLost": 2.0,
+        "goalsConceded": 1.0,
+        "totalRedCards": 0.0,
+        "groundDuelsLost": 2.0,
+        "totalFoulsWon": 1.0,
+        "winningGoal": 0.0,
+        "duels": 3.0,
+        "putthroughBlockedDistributionWon": 1.0,
+        "recoveries": 1.0,
+        "appearances": 1.0,
+        "unsuccessfulShortPasses": 2.0,
+        "gamesPlayed": 1.0,
+        "unsuccessfulDribbles": 1.0,
+        "successfulPassesOppositionHalf": 1.0,
+        "goalsConcededInsideBox": 1.0,
+        "totalUnsuccessfulPassesExclCrossesAndCorners": 2.0,
+        "unsuccessfulCrossesAndCorners": 3.0,
+        "unsuccessfulCrossesOpenPlay": 3.0,
+        "totalPasses": 5.0,
+        "timesTackled": 1.0,
+        "groundDuels": 3.0,
+        "straightRedCards": 0.0,
+        "openPlayPasses": 5.0,
+        "substituteOn": 1.0,
+        "totalLossesOfPossession": 6.0,
+        "leftsidePasses": 3.0,
+        "backwardPasses": 2.0,
+        "timePlayed": 16.0,
+        "touches": 12.0,
+        "duelsWon": 1.0,
+        "putthroughBlockedDistribution": 2.0,
+        "groundDuelsWon": 1.0,
+        "successfulPassesOwnHalf": 2.0,
+        "successfulShortPasses": 3.0,
+        "yellowCards": 0.0,
+        "unsuccessfulPassesOwnHalf": 1.0
+      }
+    },
+    {
+      "playerMetadata": {
+        "currentTeam": {
+          "name": "Bournemouth",
+          "id": "91",
+          "shortName": "Bournemouth"
+        },
+        "firstName": "Hamed",
+        "lastName": "Traor\u00e9",
+        "country": {
+          "isoCode": "CI",
+          "country": "Cote d\u2019Ivoire",
+          "demonym": "Ivorian"
+        },
+        "name": "Hamed Traor\u00e9",
+        "id": "424044",
+        "position": "Midfielder"
+      },
+      "stats": {
+        "duelsLost": 3.0,
+        "totalClearances": 1.0,
+        "goalsConceded": 2.0,
+        "totalRedCards": 0.0,
+        "groundDuelsLost": 1.0,
+        "winningGoal": 0.0,
+        "duels": 4.0,
+        "forwardPasses": 1.0,
+        "recoveries": 2.0,
+        "appearances": 1.0,
+        "totalTackles": 1.0,
+        "gamesPlayed": 1.0,
+        "tacklesLost": 1.0,
+        "goalAssists": 1.0,
+        "unsuccessfulDribbles": 1.0,
+        "goalsConcededInsideBox": 2.0,
+        "unsuccessfulCrossesAndCorners": 1.0,
+        "totalPasses": 2.0,
+        "timesTackled": 1.0,
+        "groundDuels": 2.0,
+        "straightRedCards": 0.0,
+        "openPlayPasses": 2.0,
+        "substituteOn": 1.0,
+        "totalLossesOfPossession": 2.0,
+        "cornersTakenInclShortCorners": 1.0,
+        "aerialDuels": 2.0,
+        "leftsidePasses": 1.0,
+        "unsuccessfulCornersIntoBox": 1.0,
+        "timePlayed": 16.0,
+        "touches": 7.0,
+        "aerialDuelsLost": 2.0,
+        "duelsWon": 1.0,
+        "groundDuelsWon": 1.0,
+        "successfulPassesOwnHalf": 2.0,
+        "successfulShortPasses": 2.0,
+        "yellowCards": 0.0
+      }
+    },
+    {
+      "playerMetadata": {
+        "currentTeam": {
+          "name": "Manchester United",
+          "id": "1",
+          "shortName": "Man Utd"
+        },
+        "firstName": "Bendito",
+        "lastName": "Mantato",
+        "country": {
+          "isoCode": "GB-ENG",
+          "country": "England",
+          "demonym": "English"
+        },
+        "name": "Bendito Mantato",
+        "id": "576620",
+        "position": "Forward"
+      },
+      "stats": {
+        "duelsLost": 1.0,
+        "keyPassesAttemptAssists": 1.0,
+        "totalRedCards": 0.0,
+        "groundDuelsLost": 1.0,
+        "winningGoal": 0.0,
+        "duels": 1.0,
+        "appearances": 1.0,
+        "gamesPlayed": 1.0,
+        "successfulLayoffs": 1.0,
+        "unsuccessfulDribbles": 1.0,
+        "successfulPassesOppositionHalf": 4.0,
+        "unsuccessfulCrossesAndCorners": 1.0,
+        "unsuccessfulCrossesOpenPlay": 1.0,
+        "totalPasses": 5.0,
+        "timesTackled": 1.0,
+        "groundDuels": 1.0,
+        "straightRedCards": 0.0,
+        "openPlayPasses": 5.0,
+        "substituteOn": 1.0,
+        "totalLossesOfPossession": 2.0,
+        "leftsidePasses": 4.0,
+        "backwardPasses": 1.0,
+        "timePlayed": 15.0,
+        "touches": 8.0,
+        "successfulPassesOwnHalf": 1.0,
+        "successfulShortPasses": 5.0,
+        "yellowCards": 0.0
+      }
+    },
+    {
+      "playerMetadata": {
+        "currentTeam": {
+          "name": "Manchester United",
+          "id": "1",
+          "shortName": "Man Utd"
+        },
+        "firstName": "Tyrell",
+        "lastName": "Malacia",
+        "country": {
+          "isoCode": "NL",
+          "country": "Netherlands",
+          "demonym": "Dutch"
+        },
+        "name": "Tyrell Malacia",
+        "id": "222690",
+        "position": "Defender"
+      },
+      "stats": {
+        "duelsLost": 2.0,
+        "totalClearances": 1.0,
+        "goalsConceded": 1.0,
+        "totalRedCards": 0.0,
+        "groundDuelsLost": 1.0,
+        "rightsidePasses": 5.0,
+        "winningGoal": 0.0,
+        "duels": 5.0,
+        "forwardPasses": 5.0,
+        "recoveries": 3.0,
+        "appearances": 3.0,
+        "totalTackles": 3.0,
+        "gamesPlayed": 3.0,
+        "tacklesLost": 2.0,
+        "successfulPassesOppositionHalf": 8.0,
+        "goalsConcededInsideBox": 1.0,
+        "totalUnsuccessfulPassesExclCrossesAndCorners": 2.0,
+        "totalPasses": 13.0,
+        "timesTackled": 1.0,
+        "groundDuels": 4.0,
+        "straightRedCards": 0.0,
+        "openPlayPasses": 13.0,
+        "substituteOn": 3.0,
+        "totalLossesOfPossession": 3.0,
+        "tacklesWon": 1.0,
+        "aerialDuels": 1.0,
+        "backwardPasses": 3.0,
+        "timePlayed": 15.0,
+        "touches": 23.0,
+        "aerialDuelsLost": 1.0,
+        "duelsWon": 3.0,
+        "throwInsToOwnPlayer": 5.0,
+        "groundDuelsWon": 3.0,
+        "successfulPassesOwnHalf": 3.0,
+        "successfulShortPasses": 11.0,
+        "yellowCards": 0.0,
+        "unsuccessfulLongPasses": 2.0
+      }
+    },
+    {
+      "playerMetadata": {
+        "currentTeam": {
+          "name": "Tottenham Hotspur",
+          "id": "6",
+          "shortName": "Spurs"
+        },
+        "firstName": "Callum",
+        "lastName": "Olusesi",
+        "country": {
+          "isoCode": "GB-ENG",
+          "country": "England",
+          "demonym": "English"
+        },
+        "name": "Callum Olusesi",
+        "id": "499726",
+        "position": "Midfielder"
+      },
+      "stats": {
+        "straightRedCards": 0.0,
+        "openPlayPasses": 8.0,
+        "substituteOn": 1.0,
+        "totalRedCards": 0.0,
+        "winningGoal": 0.0,
+        "leftsidePasses": 3.0,
+        "forwardPasses": 2.0,
+        "recoveries": 2.0,
+        "successfulLongPasses": 1.0,
+        "backwardPasses": 3.0,
+        "appearances": 1.0,
+        "timePlayed": 14.0,
+        "touches": 9.0,
+        "gamesPlayed": 1.0,
+        "successfulLayoffs": 1.0,
+        "successfulPassesOwnHalf": 1.0,
+        "successfulShortPasses": 7.0,
+        "successfulPassesOppositionHalf": 7.0,
+        "totalPasses": 8.0,
+        "yellowCards": 0.0
+      }
+    },
+    {
+      "playerMetadata": {
+        "currentTeam": {
+          "name": "Wolverhampton Wanderers",
+          "id": "39",
+          "shortName": "Wolves"
+        },
+        "firstName": "Sasa",
+        "lastName": "Kalajdzic",
+        "country": {
+          "isoCode": "AT",
+          "country": "Austria",
+          "demonym": "Austrian"
+        },
+        "name": "Sasa Kalajdzic",
+        "id": "429414",
+        "position": "Forward"
+      },
+      "stats": {
+        "duelsLost": 3.0,
+        "totalRedCards": 0.0,
+        "groundDuelsLost": 2.0,
+        "rightsidePasses": 1.0,
+        "winningGoal": 0.0,
+        "duels": 5.0,
+        "forwardPasses": 1.0,
+        "recoveries": 1.0,
+        "appearances": 1.0,
+        "unsuccessfulShortPasses": 1.0,
+        "gamesPlayed": 1.0,
+        "successfulLayoffs": 4.0,
+        "unsuccessfulDribbles": 1.0,
+        "successfulPassesOppositionHalf": 2.0,
+        "totalUnsuccessfulPassesExclCrossesAndCorners": 1.0,
+        "totalPasses": 5.0,
+        "timesTackled": 2.0,
+        "groundDuels": 2.0,
+        "aerialDuelsWon": 2.0,
+        "straightRedCards": 0.0,
+        "openPlayPasses": 5.0,
+        "substituteOn": 1.0,
+        "totalLossesOfPossession": 4.0,
+        "aerialDuels": 3.0,
+        "interceptions": 1.0,
+        "backwardPasses": 3.0,
+        "timePlayed": 14.0,
+        "touches": 11.0,
+        "aerialDuelsLost": 1.0,
+        "duelsWon": 2.0,
+        "successfulPassesOwnHalf": 2.0,
+        "successfulShortPasses": 4.0,
+        "totalTouchesInOppositionBox": 1.0,
+        "yellowCards": 0.0
+      }
+    },
+    {
+      "playerMetadata": {
+        "currentTeam": {
+          "name": "Newcastle United",
+          "id": "4",
+          "shortName": "Newcastle"
+        },
+        "firstName": "Sean",
+        "lastName": "Neave",
+        "country": {
+          "isoCode": "GB-ENG",
+          "country": "England",
+          "demonym": "English"
+        },
+        "name": "Sean Neave",
+        "id": "599303",
+        "position": "Forward"
+      },
+      "stats": {
+        "groundDuels": 1.0,
+        "duelsLost": 2.0,
+        "straightRedCards": 0.0,
+        "substituteOn": 1.0,
+        "totalLossesOfPossession": 2.0,
+        "goalsConceded": 1.0,
+        "aerialDuels": 1.0,
+        "totalRedCards": 0.0,
+        "groundDuelsLost": 1.0,
+        "blockedShots": 1.0,
+        "winningGoal": 0.0,
+        "duels": 2.0,
+        "appearances": 1.0,
+        "timePlayed": 13.0,
+        "touches": 5.0,
+        "aerialDuelsLost": 1.0,
+        "throwInsToOwnPlayer": 1.0,
+        "gamesPlayed": 1.0,
+        "goalsConcededOutsideBox": 1.0,
+        "unsuccessfulDribbles": 1.0,
+        "totalTouchesInOppositionBox": 1.0,
+        "yellowCards": 0.0,
+        "timesTackled": 1.0
+      }
+    },
+    {
+      "playerMetadata": {
+        "currentTeam": {
+          "name": "Ipswich Town",
+          "id": "40",
+          "shortName": "Ipswich"
+        },
+        "firstName": "Dan",
+        "lastName": "Neil",
+        "country": {
+          "isoCode": "GB-ENG",
+          "country": "England",
+          "demonym": "English"
+        },
+        "name": "Dan Neil",
+        "id": "223336",
+        "position": "Midfielder"
+      },
+      "stats": {
+        "duelsLost": 2.0,
+        "totalClearances": 1.0,
+        "totalRedCards": 0.0,
+        "totalFoulsWon": 1.0,
+        "winningGoal": 0.0,
+        "duels": 3.0,
+        "forwardPasses": 3.0,
+        "appearances": 3.0,
+        "unsuccessfulShortPasses": 1.0,
+        "gamesPlayed": 3.0,
+        "successfulLayoffs": 1.0,
+        "successfulPassesOppositionHalf": 4.0,
+        "totalUnsuccessfulPassesExclCrossesAndCorners": 1.0,
+        "totalPasses": 9.0,
+        "groundDuels": 1.0,
+        "straightRedCards": 0.0,
+        "openPlayPasses": 9.0,
+        "substituteOn": 3.0,
+        "totalLossesOfPossession": 1.0,
+        "aerialDuels": 2.0,
+        "leftsidePasses": 5.0,
+        "interceptions": 1.0,
+        "successfulLongPasses": 1.0,
+        "backwardPasses": 1.0,
+        "timePlayed": 13.0,
+        "touches": 14.0,
+        "aerialDuelsLost": 2.0,
+        "duelsWon": 1.0,
+        "groundDuelsWon": 1.0,
+        "successfulPassesOwnHalf": 4.0,
+        "successfulShortPasses": 7.0,
+        "yellowCards": 0.0
+      }
+    },
+    {
+      "playerMetadata": {
+        "currentTeam": {
+          "name": "Wolverhampton Wanderers",
+          "id": "39",
+          "shortName": "Wolves"
+        },
+        "firstName": "Tom",
+        "lastName": "Edozie",
+        "country": {
+          "isoCode": "GB-ENG",
+          "country": "England",
+          "demonym": "English"
+        },
+        "name": "Tom Edozie",
+        "id": "596054",
+        "position": "Forward"
+      },
+      "stats": {
+        "duelsLost": 3.0,
+        "totalRedCards": 0.0,
+        "groundDuelsLost": 3.0,
+        "rightsidePasses": 1.0,
+        "shotsOnTargetIncGoals": 1.0,
+        "winningGoal": 0.0,
+        "duels": 6.0,
+        "homeGoals": 1.0,
+        "forwardPasses": 2.0,
+        "recoveries": 1.0,
+        "appearances": 3.0,
+        "totalTackles": 1.0,
+        "rightFootGoals": 1.0,
+        "totalShots": 2.0,
+        "unsuccessfulShortPasses": 2.0,
+        "gamesPlayed": 3.0,
+        "tacklesLost": 1.0,
+        "unsuccessfulDribbles": 1.0,
+        "successfulPassesOppositionHalf": 3.0,
+        "totalUnsuccessfulPassesExclCrossesAndCorners": 2.0,
+        "totalPasses": 7.0,
+        "goals": 1.0,
+        "timesTackled": 3.0,
+        "awayGoals": 0.0,
+        "groundDuels": 6.0,
+        "straightRedCards": 0.0,
+        "openPlayPasses": 7.0,
+        "shotsOffTargetIncWoodwork": 1.0,
+        "substituteOn": 3.0,
+        "totalLossesOfPossession": 5.0,
+        "successfulDribbles": 2.0,
+        "leftsidePasses": 2.0,
+        "successfulLongPasses": 1.0,
+        "backwardPasses": 2.0,
+        "timePlayed": 12.0,
+        "touches": 16.0,
+        "duelsWon": 3.0,
+        "hitWoodwork": 1.0,
+        "groundDuelsWon": 3.0,
+        "successfulPassesOwnHalf": 2.0,
+        "successfulShortPasses": 4.0,
+        "totalTouchesInOppositionBox": 3.0,
+        "yellowCards": 0.0
+      }
+    },
+    {
+      "playerMetadata": {
+        "currentTeam": {
+          "name": "Nottingham Forest",
+          "id": "17",
+          "shortName": "Nott'm Forest"
+        },
+        "firstName": "Jo\u00e3o Pedro",
+        "lastName": "Ferreira Silva",
+        "country": {
+          "isoCode": "PT",
+          "country": "Portugal",
+          "demonym": "Portugese"
+        },
+        "name": "Jota Silva",
+        "id": "510500",
+        "position": "Forward",
+        "knownName": "Jota Silva"
+      },
+      "stats": {
+        "duelsLost": 1.0,
+        "totalClearances": 1.0,
+        "totalRedCards": 0.0,
+        "totalFoulsWon": 1.0,
+        "winningGoal": 0.0,
+        "duels": 4.0,
+        "appearances": 1.0,
+        "totalTackles": 2.0,
+        "gamesPlayed": 1.0,
+        "tacklesLost": 1.0,
+        "successfulPassesOppositionHalf": 2.0,
+        "unsuccessfulCrossesAndCorners": 1.0,
+        "unsuccessfulCrossesOpenPlay": 1.0,
+        "totalPasses": 2.0,
+        "groundDuels": 3.0,
+        "straightRedCards": 0.0,
+        "openPlayPasses": 2.0,
+        "substituteOn": 1.0,
+        "totalLossesOfPossession": 2.0,
+        "tacklesWon": 1.0,
+        "aerialDuels": 1.0,
+        "leftsidePasses": 1.0,
+        "backwardPasses": 1.0,
+        "timePlayed": 11.0,
+        "touches": 8.0,
+        "aerialDuelsLost": 1.0,
+        "duelsWon": 3.0,
+        "groundDuelsWon": 3.0,
+        "successfulShortPasses": 2.0,
+        "totalTouchesInOppositionBox": 2.0,
+        "yellowCards": 0.0
+      }
+    },
+    {
+      "playerMetadata": {
+        "currentTeam": {
+          "name": "Burnley",
+          "id": "90",
+          "shortName": "Burnley"
+        },
+        "firstName": "Jaydon",
+        "lastName": "Banel",
+        "country": {
+          "isoCode": "NL",
+          "country": "Netherlands",
+          "demonym": "Dutch"
+        },
+        "name": "Jaydon Banel",
+        "id": "551206",
+        "position": "Forward"
+      },
+      "stats": {
+        "duelsLost": 3.0,
+        "totalRedCards": 0.0,
+        "groundDuelsLost": 2.0,
+        "rightsidePasses": 2.0,
+        "totalFoulsWon": 1.0,
+        "winningGoal": 0.0,
+        "duels": 4.0,
+        "forwardPasses": 1.0,
+        "appearances": 1.0,
+        "gamesPlayed": 1.0,
+        "unsuccessfulDribbles": 1.0,
+        "successfulPassesOppositionHalf": 3.0,
+        "totalPasses": 4.0,
+        "timesTackled": 1.0,
+        "groundDuels": 3.0,
+        "straightRedCards": 0.0,
+        "openPlayPasses": 4.0,
+        "substituteOn": 1.0,
+        "totalLossesOfPossession": 2.0,
+        "aerialDuels": 1.0,
+        "totalFoulsConceded": 1.0,
+        "backwardPasses": 1.0,
+        "timePlayed": 9.0,
+        "touches": 7.0,
+        "aerialDuelsLost": 1.0,
+        "duelsWon": 1.0,
+        "groundDuelsWon": 1.0,
+        "successfulPassesOwnHalf": 1.0,
+        "successfulShortPasses": 4.0,
+        "foulAttemptedTackle": 1.0,
+        "yellowCards": 0.0
+      }
+    },
+    {
+      "playerMetadata": {
+        "currentTeam": {
+          "name": "Aston Villa",
+          "id": "7",
+          "shortName": "Aston Villa"
+        },
+        "firstName": "Jamaldeen",
+        "lastName": "Jimoh-Aloba",
+        "country": {
+          "isoCode": "GB-ENG",
+          "country": "England",
+          "demonym": "English"
+        },
+        "name": "Jamaldeen Jimoh-Aloba",
+        "id": "559962",
+        "position": "Midfielder"
+      },
+      "stats": {
+        "duelsLost": 1.0,
+        "totalRedCards": 0.0,
+        "groundDuelsLost": 1.0,
+        "rightsidePasses": 4.0,
+        "totalFoulsWon": 1.0,
+        "winningGoal": 0.0,
+        "duels": 2.0,
+        "recoveries": 1.0,
+        "appearances": 1.0,
+        "unsuccessfulShortPasses": 1.0,
+        "gamesPlayed": 1.0,
+        "unsuccessfulDribbles": 1.0,
+        "successfulPassesOppositionHalf": 2.0,
+        "totalUnsuccessfulPassesExclCrossesAndCorners": 1.0,
+        "totalPasses": 7.0,
+        "timesTackled": 1.0,
+        "groundDuels": 2.0,
+        "straightRedCards": 0.0,
+        "openPlayPasses": 7.0,
+        "substituteOn": 1.0,
+        "totalLossesOfPossession": 2.0,
+        "leftsidePasses": 1.0,
+        "backwardPasses": 2.0,
+        "timePlayed": 8.0,
+        "touches": 11.0,
+        "duelsWon": 1.0,
+        "groundDuelsWon": 1.0,
+        "successfulPassesOwnHalf": 4.0,
+        "successfulShortPasses": 6.0,
+        "yellowCards": 0.0,
+        "unsuccessfulPassesOwnHalf": 1.0
+      }
+    },
+    {
+      "playerMetadata": {
+        "currentTeam": {
+          "name": "West Ham United",
+          "id": "21",
+          "shortName": "West Ham"
+        },
+        "firstName": "George",
+        "lastName": "Earthy",
+        "country": {
+          "isoCode": "GB-ENG",
+          "country": "England",
+          "demonym": "English"
+        },
+        "name": "George Earthy",
+        "id": "490885",
+        "position": "Midfielder"
+      },
+      "stats": {
+        "straightRedCards": 0.0,
+        "openPlayPasses": 3.0,
+        "substituteOn": 1.0,
+        "goalsConceded": 1.0,
+        "totalRedCards": 0.0,
+        "winningGoal": 0.0,
+        "leftsidePasses": 1.0,
+        "backwardPasses": 2.0,
+        "appearances": 1.0,
+        "timePlayed": 8.0,
+        "touches": 3.0,
+        "gamesPlayed": 1.0,
+        "successfulLayoffs": 1.0,
+        "successfulPassesOwnHalf": 2.0,
+        "successfulShortPasses": 3.0,
+        "successfulPassesOppositionHalf": 1.0,
+        "goalsConcededInsideBox": 1.0,
+        "totalPasses": 3.0,
+        "totalTouchesInOppositionBox": 1.0,
+        "yellowCards": 0.0
+      }
+    },
+    {
+      "playerMetadata": {
+        "currentTeam": {
+          "name": "Leeds United",
+          "id": "2",
+          "shortName": "Leeds"
+        },
+        "firstName": "Sam",
+        "lastName": "Byram",
+        "country": {
+          "isoCode": "GB-ENG",
+          "country": "England",
+          "demonym": "English"
+        },
+        "name": "Sam Byram",
+        "id": "113564",
+        "position": "Defender"
+      },
+      "stats": {
+        "duelsLost": 1.0,
+        "penaltyGoalsConceded": 1.0,
+        "totalClearances": 2.0,
+        "goalsConceded": 1.0,
+        "totalRedCards": 0.0,
+        "groundDuelsLost": 1.0,
+        "winningGoal": 0.0,
+        "duels": 2.0,
+        "forwardPasses": 4.0,
+        "recoveries": 1.0,
+        "appearances": 2.0,
+        "totalTackles": 1.0,
+        "unsuccessfulShortPasses": 1.0,
+        "gamesPlayed": 2.0,
+        "tacklesLost": 1.0,
+        "successfulPassesOppositionHalf": 2.0,
+        "goalsConcededInsideBox": 1.0,
+        "totalUnsuccessfulPassesExclCrossesAndCorners": 3.0,
+        "totalPasses": 6.0,
+        "offsides": 1.0,
+        "groundDuels": 2.0,
+        "straightRedCards": 0.0,
+        "openPlayPasses": 6.0,
+        "substituteOn": 2.0,
+        "totalLossesOfPossession": 3.0,
+        "tacklesWon": 1.0,
+        "leftsidePasses": 2.0,
+        "totalFoulsConceded": 1.0,
+        "timePlayed": 8.0,
+        "touches": 10.0,
+        "duelsWon": 1.0,
+        "throwInsToOwnPlayer": 1.0,
+        "groundDuelsWon": 1.0,
+        "unsuccessfulLaunches": 1.0,
+        "successfulPassesOwnHalf": 1.0,
+        "successfulShortPasses": 3.0,
+        "foulAttemptedTackle": 1.0,
+        "yellowCards": 0.0,
+        "unsuccessfulLongPasses": 2.0,
+        "unsuccessfulPassesOwnHalf": 2.0
+      }
+    },
+    {
+      "playerMetadata": {
+        "currentTeam": {
+          "name": "Crystal Palace",
+          "id": "31",
+          "shortName": "Crystal Palace"
+        },
+        "firstName": "Jo\u00e9l",
+        "lastName": "Drakes-Thomas",
+        "country": {
+          "isoCode": "GB-ENG",
+          "country": "England",
+          "demonym": "English"
+        },
+        "name": "Jo\u00e9l Drakes-Thomas",
+        "id": "672492",
+        "position": "Forward"
+      },
+      "stats": {
+        "duelsLost": 2.0,
+        "goalsConceded": 1.0,
+        "totalRedCards": 0.0,
+        "groundDuelsLost": 2.0,
+        "rightsidePasses": 4.0,
+        "winningGoal": 0.0,
+        "duels": 3.0,
+        "forwardPasses": 3.0,
+        "recoveries": 2.0,
+        "appearances": 2.0,
+        "totalTackles": 1.0,
+        "unsuccessfulShortPasses": 3.0,
+        "gamesPlayed": 2.0,
+        "unsuccessfulDribbles": 1.0,
+        "successfulPassesOppositionHalf": 6.0,
+        "totalUnsuccessfulPassesExclCrossesAndCorners": 3.0,
+        "totalPasses": 11.0,
+        "timesTackled": 1.0,
+        "groundDuels": 3.0,
+        "straightRedCards": 0.0,
+        "openPlayPasses": 11.0,
+        "substituteOn": 2.0,
+        "totalLossesOfPossession": 4.0,
+        "tacklesWon": 1.0,
+        "leftsidePasses": 2.0,
+        "totalFoulsConceded": 1.0,
+        "backwardPasses": 2.0,
+        "timePlayed": 7.0,
+        "touches": 13.0,
+        "duelsWon": 1.0,
+        "goalsConcededOutsideBox": 1.0,
+        "groundDuelsWon": 1.0,
+        "successfulPassesOwnHalf": 2.0,
+        "successfulShortPasses": 8.0,
+        "foulAttemptedTackle": 1.0,
+        "yellowCards": 0.0,
+        "unsuccessfulPassesOwnHalf": 2.0
+      }
+    },
+    {
+      "playerMetadata": {
+        "currentTeam": {
+          "name": "Newcastle United",
+          "id": "4",
+          "shortName": "Newcastle"
+        },
+        "firstName": "Alex",
+        "lastName": "Murphy",
+        "country": {
+          "isoCode": "IE",
+          "country": "Ireland",
+          "demonym": "Irish"
+        },
+        "name": "Alex Murphy",
+        "id": "545477",
+        "position": "Defender"
+      },
+      "stats": {
+        "totalClearances": 2.0,
+        "goalsConceded": 1.0,
+        "totalRedCards": 0.0,
+        "rightsidePasses": 2.0,
+        "winningGoal": 0.0,
+        "appearances": 2.0,
+        "gamesPlayed": 2.0,
+        "successfulPassesOppositionHalf": 3.0,
+        "goalsConcededInsideBox": 1.0,
+        "totalPasses": 7.0,
+        "goalKicks": 1.0,
+        "straightRedCards": 0.0,
+        "gkSuccessfulDistribution": 1.0,
+        "openPlayPasses": 7.0,
+        "substituteOn": 2.0,
+        "blocks": 1.0,
+        "leftsidePasses": 2.0,
+        "interceptions": 1.0,
+        "backwardPasses": 3.0,
+        "timePlayed": 7.0,
+        "touches": 13.0,
+        "throwInsToOwnPlayer": 2.0,
+        "successfulPassesOwnHalf": 4.0,
+        "successfulShortPasses": 7.0,
+        "totalTouchesInOppositionBox": 1.0,
+        "yellowCards": 0.0
+      }
+    },
+    {
+      "playerMetadata": {
+        "currentTeam": {
+          "name": "Tottenham Hotspur",
+          "id": "6",
+          "shortName": "Spurs"
+        },
+        "firstName": "Dane",
+        "lastName": "Scarlett",
+        "country": {
+          "isoCode": "GB-ENG",
+          "country": "England",
+          "demonym": "English"
+        },
+        "name": "Dane Scarlett",
+        "id": "490145",
+        "position": "Forward"
+      },
+      "stats": {
+        "duelsLost": 4.0,
+        "successfulCrossesOpenPlay": 1.0,
+        "totalRedCards": 0.0,
+        "groundDuelsLost": 2.0,
+        "rightsidePasses": 1.0,
+        "winningGoal": 0.0,
+        "duels": 4.0,
+        "forwardPasses": 1.0,
+        "recoveries": 1.0,
+        "appearances": 2.0,
+        "unsuccessfulShortPasses": 2.0,
+        "gamesPlayed": 2.0,
+        "successfulPassesOppositionHalf": 1.0,
+        "totalUnsuccessfulPassesExclCrossesAndCorners": 2.0,
+        "totalPasses": 4.0,
+        "timesTackled": 1.0,
+        "groundDuels": 2.0,
+        "straightRedCards": 0.0,
+        "openPlayPasses": 4.0,
+        "substituteOn": 2.0,
+        "totalLossesOfPossession": 5.0,
+        "aerialDuels": 2.0,
+        "leftsidePasses": 1.0,
+        "totalFoulsConceded": 1.0,
+        "successfulLongPasses": 1.0,
+        "backwardPasses": 2.0,
+        "successfulCrossesAndCorners": 1.0,
+        "timePlayed": 7.0,
+        "touches": 9.0,
+        "unsuccessfulLayoffs": 1.0,
+        "aerialDuelsLost": 2.0,
+        "successfulPassesOwnHalf": 2.0,
+        "successfulShortPasses": 2.0,
+        "foulAttemptedTackle": 1.0,
+        "totalTouchesInOppositionBox": 1.0,
+        "yellowCards": 0.0,
+        "unsuccessfulPassesOwnHalf": 1.0
+      }
+    },
+    {
+      "playerMetadata": {
+        "currentTeam": {
+          "name": "Bournemouth",
+          "id": "91",
+          "shortName": "Bournemouth"
+        },
+        "firstName": "Ben",
+        "lastName": "Winterburn",
+        "country": {
+          "isoCode": "GB-ENG",
+          "country": "England",
+          "demonym": "English"
+        },
+        "name": "Ben Winterburn",
+        "id": "606775",
+        "position": "Midfielder"
+      },
+      "stats": {
+        "duelsLost": 1.0,
+        "straightRedCards": 0.0,
+        "openPlayPasses": 1.0,
+        "substituteOn": 1.0,
+        "totalLossesOfPossession": 1.0,
+        "goalsConceded": 2.0,
+        "aerialDuels": 1.0,
+        "totalRedCards": 0.0,
+        "winningGoal": 0.0,
+        "duels": 1.0,
+        "forwardPasses": 1.0,
+        "appearances": 1.0,
+        "timePlayed": 6.0,
+        "touches": 2.0,
+        "aerialDuelsLost": 1.0,
+        "unsuccessfulShortPasses": 1.0,
+        "gamesPlayed": 1.0,
+        "goalsConcededInsideBox": 2.0,
+        "totalUnsuccessfulPassesExclCrossesAndCorners": 1.0,
+        "totalPasses": 1.0,
+        "yellowCards": 0.0
+      }
+    },
+    {
+      "playerMetadata": {
+        "currentTeam": {
+          "name": "Crystal Palace",
+          "id": "31",
+          "shortName": "Crystal Palace"
+        },
+        "firstName": "Kaden",
+        "lastName": "Rodney",
+        "country": {
+          "isoCode": "GB-ENG",
+          "country": "England",
+          "demonym": "English"
+        },
+        "name": "Kaden Rodney",
+        "id": "530318",
+        "position": "Midfielder"
+      },
+      "stats": {
+        "duelsLost": 2.0,
+        "totalRedCards": 0.0,
+        "groundDuelsLost": 1.0,
+        "rightsidePasses": 2.0,
+        "winningGoal": 0.0,
+        "duels": 2.0,
+        "forwardPasses": 2.0,
+        "appearances": 1.0,
+        "unsuccessfulShortPasses": 1.0,
+        "gamesPlayed": 1.0,
+        "successfulPassesOppositionHalf": 1.0,
+        "totalUnsuccessfulPassesExclCrossesAndCorners": 2.0,
+        "totalPasses": 5.0,
+        "groundDuels": 1.0,
+        "straightRedCards": 0.0,
+        "openPlayPasses": 5.0,
+        "substituteOn": 1.0,
+        "totalLossesOfPossession": 2.0,
+        "aerialDuels": 1.0,
+        "leftsidePasses": 1.0,
+        "totalFoulsConceded": 1.0,
+        "timePlayed": 3.0,
+        "touches": 5.0,
+        "aerialDuelsLost": 1.0,
+        "unsuccessfulLaunches": 1.0,
+        "successfulPassesOwnHalf": 2.0,
+        "successfulShortPasses": 3.0,
+        "foulAttemptedTackle": 1.0,
+        "yellowCards": 0.0,
+        "unsuccessfulLongPasses": 1.0
+      }
+    },
+    {
+      "playerMetadata": {
+        "currentTeam": {
+          "name": "Manchester United",
+          "id": "1",
+          "shortName": "Man Utd"
+        },
+        "firstName": "Tyler",
+        "lastName": "Fredricson",
+        "country": {
+          "isoCode": "GB-ENG",
+          "country": "England",
+          "demonym": "English"
+        },
+        "name": "Tyler Fredricson",
+        "id": "547676",
+        "position": "Defender"
+      },
+      "stats": {
+        "straightRedCards": 0.0,
+        "openPlayPasses": 1.0,
+        "substituteOn": 1.0,
+        "totalLossesOfPossession": 1.0,
+        "totalClearances": 2.0,
+        "totalRedCards": 0.0,
+        "winningGoal": 0.0,
+        "forwardPasses": 1.0,
+        "appearances": 1.0,
+        "timePlayed": 2.0,
+        "touches": 3.0,
+        "gamesPlayed": 1.0,
+        "unsuccessfulLaunches": 1.0,
+        "totalUnsuccessfulPassesExclCrossesAndCorners": 1.0,
+        "totalPasses": 1.0,
+        "yellowCards": 0.0,
+        "unsuccessfulLongPasses": 1.0
+      }
+    },
+    {
+      "playerMetadata": {
+        "currentTeam": {
+          "name": "Crystal Palace",
+          "id": "31",
+          "shortName": "Crystal Palace"
+        },
+        "firstName": "Odsonne",
+        "lastName": "\u00c9douard",
+        "country": {
+          "isoCode": "FR",
+          "country": "France",
+          "demonym": "French"
+        },
+        "name": "Odsonne \u00c9douard",
+        "id": "199670",
+        "position": "Forward"
+      },
+      "stats": {
+        "duelsLost": 2.0,
+        "totalRedCards": 0.0,
+        "totalFoulsWon": 1.0,
+        "winningGoal": 0.0,
+        "duels": 4.0,
+        "appearances": 1.0,
+        "totalTackles": 1.0,
+        "gamesPlayed": 1.0,
+        "successfulLayoffs": 1.0,
+        "successfulPassesOppositionHalf": 1.0,
+        "totalPasses": 1.0,
+        "groundDuels": 2.0,
+        "straightRedCards": 0.0,
+        "openPlayPasses": 1.0,
+        "substituteOn": 1.0,
+        "totalLossesOfPossession": 1.0,
+        "tacklesWon": 1.0,
+        "aerialDuels": 2.0,
+        "backwardPasses": 1.0,
+        "timePlayed": 2.0,
+        "touches": 5.0,
+        "aerialDuelsLost": 2.0,
+        "duelsWon": 2.0,
+        "groundDuelsWon": 2.0,
+        "successfulShortPasses": 1.0,
+        "yellowCards": 0.0
+      }
+    },
+    {
+      "playerMetadata": {
+        "currentTeam": {
+          "name": "Brentford",
+          "id": "94",
+          "shortName": "Brentford"
+        },
+        "firstName": "Josh",
+        "lastName": "Dasilva",
+        "country": {
+          "isoCode": "GB-ENG",
+          "country": "England",
+          "demonym": "English"
+        },
+        "name": "Josh Dasilva",
+        "id": "183656",
+        "position": "Midfielder"
+      },
+      "stats": {
+        "duelsLost": 1.0,
+        "keyPassesAttemptAssists": 1.0,
+        "totalRedCards": 0.0,
+        "groundDuelsLost": 1.0,
+        "rightsidePasses": 2.0,
+        "winningGoal": 0.0,
+        "duels": 1.0,
+        "putthroughBlockedDistributionWon": 1.0,
+        "forwardPasses": 2.0,
+        "recoveries": 1.0,
+        "appearances": 2.0,
+        "totalShots": 1.0,
+        "unsuccessfulShortPasses": 1.0,
+        "gamesPlayed": 2.0,
+        "successfulLayoffs": 1.0,
+        "unsuccessfulDribbles": 1.0,
+        "successfulPassesOppositionHalf": 2.0,
+        "totalUnsuccessfulPassesExclCrossesAndCorners": 1.0,
+        "totalPasses": 5.0,
+        "timesTackled": 1.0,
+        "groundDuels": 1.0,
+        "straightRedCards": 0.0,
+        "openPlayPasses": 5.0,
+        "shotsOffTargetIncWoodwork": 1.0,
+        "substituteOn": 2.0,
+        "totalLossesOfPossession": 2.0,
+        "leftsidePasses": 1.0,
+        "backwardPasses": 1.0,
+        "timePlayed": 2.0,
+        "touches": 8.0,
+        "putthroughBlockedDistribution": 1.0,
+        "successfulPassesOwnHalf": 2.0,
+        "successfulShortPasses": 4.0,
+        "totalTouchesInOppositionBox": 1.0,
+        "yellowCards": 0.0
+      }
+    },
+    {
+      "playerMetadata": {
+        "currentTeam": {
+          "name": "Tottenham Hotspur",
+          "id": "6",
+          "shortName": "Spurs"
+        },
+        "firstName": "Jun'ai",
+        "lastName": "Byfield",
+        "country": {
+          "isoCode": "GB-ENG",
+          "country": "England",
+          "demonym": "English"
+        },
+        "name": "Jun'ai Byfield",
+        "id": "640419",
+        "position": "Defender"
+      },
+      "stats": {
+        "totalRedCards": 0.0,
+        "rightsidePasses": 1.0,
+        "winningGoal": 0.0,
+        "duels": 1.0,
+        "forwardPasses": 1.0,
+        "appearances": 1.0,
+        "unsuccessfulShortPasses": 1.0,
+        "gamesPlayed": 1.0,
+        "successfulPassesOppositionHalf": 4.0,
+        "totalUnsuccessfulPassesExclCrossesAndCorners": 1.0,
+        "totalPasses": 5.0,
+        "aerialDuelsWon": 1.0,
+        "straightRedCards": 0.0,
+        "openPlayPasses": 5.0,
+        "substituteOn": 1.0,
+        "totalLossesOfPossession": 1.0,
+        "aerialDuels": 1.0,
+        "leftsidePasses": 2.0,
+        "backwardPasses": 1.0,
+        "timePlayed": 1.0,
+        "touches": 7.0,
+        "duelsWon": 1.0,
+        "throwInsToOwnPlayer": 1.0,
+        "putthroughBlockedDistribution": 1.0,
+        "successfulShortPasses": 4.0,
+        "yellowCards": 0.0
+      }
+    },
+    {
+      "playerMetadata": {
+        "currentTeam": {
+          "name": "Brentford",
+          "id": "94",
+          "shortName": "Brentford"
+        },
+        "firstName": "Kaye",
+        "lastName": "Furo",
+        "country": {
+          "isoCode": "BE",
+          "country": "Belgium",
+          "demonym": "Belgian"
+        },
+        "name": "Kaye Furo",
+        "id": "593174",
+        "position": "Forward"
+      },
+      "stats": {
+        "duelsLost": 1.0,
+        "straightRedCards": 0.0,
+        "substituteOn": 1.0,
+        "totalLossesOfPossession": 3.0,
+        "aerialDuels": 1.0,
+        "totalRedCards": 0.0,
+        "winningGoal": 0.0,
+        "duels": 1.0,
+        "totalFoulsConceded": 1.0,
+        "appearances": 1.0,
+        "timePlayed": 1.0,
+        "touches": 3.0,
+        "aerialDuelsLost": 1.0,
+        "gamesPlayed": 1.0,
+        "handballsConceded": 1.0,
+        "yellowCards": 0.0
+      }
+    },
+    {
+      "playerMetadata": {
+        "currentTeam": {
+          "name": "Brighton and Hove Albion",
+          "id": "36",
+          "shortName": "Brighton"
+        },
+        "firstName": "Joe",
+        "lastName": "Knight",
+        "country": {
+          "isoCode": "GB-ENG",
+          "country": "England",
+          "demonym": "English"
+        },
+        "name": "Joe Knight",
+        "id": "567121",
+        "position": "Midfielder"
+      },
+      "stats": {
+        "appearances": 1.0,
+        "timePlayed": 1.0,
+        "straightRedCards": 0.0,
+        "substituteOn": 1.0,
+        "gamesPlayed": 1.0,
+        "totalRedCards": 0.0,
+        "winningGoal": 0.0,
+        "yellowCards": 0.0
+      }
+    },
+    {
+      "playerMetadata": {
+        "currentTeam": {
+          "name": "Chelsea",
+          "id": "8",
+          "shortName": "Chelsea"
+        },
+        "firstName": "Shumaira",
+        "lastName": "Mheuka",
+        "country": {
+          "isoCode": "GB-ENG",
+          "country": "England",
+          "demonym": "English"
+        },
+        "name": "Shumaira Mheuka",
+        "id": "567119",
+        "position": "Forward"
+      },
+      "stats": {
+        "duelsLost": 2.0,
+        "totalClearances": 1.0,
+        "totalRedCards": 0.0,
+        "groundDuelsLost": 1.0,
+        "rightsidePasses": 1.0,
+        "winningGoal": 0.0,
+        "duels": 2.0,
+        "appearances": 1.0,
+        "unsuccessfulShortPasses": 1.0,
+        "gamesPlayed": 1.0,
+        "successfulPassesOppositionHalf": 1.0,
+        "totalUnsuccessfulPassesExclCrossesAndCorners": 1.0,
+        "totalPasses": 2.0,
+        "groundDuels": 1.0,
+        "straightRedCards": 0.0,
+        "openPlayPasses": 2.0,
+        "substituteOn": 1.0,
+        "totalLossesOfPossession": 1.0,
+        "aerialDuels": 1.0,
+        "backwardPasses": 1.0,
+        "timePlayed": 1.0,
+        "touches": 3.0,
+        "aerialDuelsLost": 1.0,
+        "successfulShortPasses": 1.0,
+        "yellowCards": 0.0,
+        "unsuccessfulPassesOwnHalf": 1.0
+      }
+    },
+    {
+      "playerMetadata": {
+        "currentTeam": {
+          "name": "Brighton and Hove Albion",
+          "id": "36",
+          "shortName": "Brighton"
+        },
+        "firstName": "Nehemiah",
+        "lastName": "Oriola",
+        "country": {
+          "isoCode": "GB-ENG",
+          "country": "England",
+          "demonym": "English"
+        },
+        "name": "Nehemiah Oriola",
+        "id": "556637",
+        "position": "Forward"
+      },
+      "stats": {
+        "appearances": 1.0,
+        "timePlayed": 1.0,
+        "straightRedCards": 0.0,
+        "substituteOn": 1.0,
+        "gamesPlayed": 1.0,
+        "totalRedCards": 0.0,
+        "winningGoal": 0.0,
+        "yellowCards": 0.0
+      }
+    },
+    {
+      "playerMetadata": {
+        "currentTeam": {
+          "name": "Tottenham Hotspur",
+          "id": "6",
+          "shortName": "Spurs"
+        },
+        "firstName": "James",
+        "lastName": "Rowswell",
+        "country": {
+          "isoCode": "GB-ENG",
+          "country": "England",
+          "demonym": "English"
+        },
+        "name": "James Rowswell",
+        "id": "499716",
+        "position": "Defender"
+      },
+      "stats": {
+        "appearances": 1.0,
+        "timePlayed": 1.0,
+        "straightRedCards": 0.0,
+        "substituteOn": 1.0,
+        "gamesPlayed": 1.0,
+        "totalRedCards": 0.0,
+        "winningGoal": 0.0,
+        "yellowCards": 0.0
+      }
+    },
+    {
+      "playerMetadata": {
+        "currentTeam": {
+          "name": "Brentford",
+          "id": "94",
+          "shortName": "Brentford"
+        },
+        "firstName": "Myles",
+        "lastName": "Peart-Harris",
+        "country": {
+          "isoCode": "GB-ENG",
+          "country": "England",
+          "demonym": "English"
+        },
+        "name": "Myles Peart-Harris",
+        "id": "450539",
+        "position": "Midfielder"
+      },
+      "stats": {
+        "groundDuels": 1.0,
+        "duelsLost": 1.0,
+        "straightRedCards": 0.0,
+        "substituteOn": 1.0,
+        "totalRedCards": 0.0,
+        "groundDuelsLost": 1.0,
+        "winningGoal": 0.0,
+        "duels": 1.0,
+        "totalFoulsConceded": 1.0,
+        "appearances": 1.0,
+        "timePlayed": 1.0,
+        "touches": 1.0,
+        "gamesPlayed": 1.0,
+        "yellowCards": 0.0
+      }
+    }
+  ]
+}

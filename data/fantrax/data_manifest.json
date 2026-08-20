@@ -1,0 +1,112 @@
+{
+  "generated_at": "2026-08-19T11:07:18.464Z",
+  "collection_scope": "Public Fantrax responses only; no authentication, no live-draft polling.",
+  "league": {
+    "league_id": "YOUR_LEAGUE_ID",
+    "league_name": "Fantasy ",
+    "season_year": 2026,
+    "draft_type": "snake",
+    "teams": 8,
+    "player_pool_count": 668,
+    "max_total_players": 16,
+    "max_active_players": 11,
+    "max_reserve_players": 5
+  },
+  "counts": {
+    "adp_rows": 505,
+    "adp_unique_player_ids": 505,
+    "normalized_players": 668,
+    "players_with_adp": 505,
+    "scoring_rules": 43,
+    "draft_picks": 128,
+    "rostered_now": 0
+  },
+  "schemas": {
+    "getLeagueInfo": [
+      "draftSettings",
+      "draftType",
+      "endDate",
+      "leagueHistoryId",
+      "leagueName",
+      "matchups",
+      "playerInfo",
+      "playoffs",
+      "poolSettings",
+      "rosterInfo",
+      "rosterPeriods",
+      "scoringPeriods",
+      "scoringSystem",
+      "seasonYear",
+      "startDate",
+      "teamInfo"
+    ],
+    "getDraftPicks": [
+      "currentDraftPicks"
+    ],
+    "getTeamRosters": [
+      "period",
+      "rosters"
+    ],
+    "getAdp_row": [
+      "ADP",
+      "id",
+      "name",
+      "pos"
+    ],
+    "getPlayerIds_row": [
+      "fantraxId",
+      "name",
+      "position",
+      "team"
+    ]
+  },
+  "source_files": [
+    {
+      "name": "adp_page_0.raw.json",
+      "bytes": 31668,
+      "sha256": "61fee57d9be30b9db609560c541c6f22d2fef43651f14e9ab98c4a951a8ed0ce",
+      "captured_file_mtime": "2026-08-19T11:06:31.688Z"
+    },
+    {
+      "name": "adp_page_500.raw.json",
+      "bytes": 381,
+      "sha256": "7a5514011eb40699511c4044445d275852a09f5d2f47f65ab695cfecc6869c0c",
+      "captured_file_mtime": "2026-08-19T11:06:31.690Z"
+    },
+    {
+      "name": "draft_picks.raw.json",
+      "bytes": 6351,
+      "sha256": "66fd2849ce1c5572fe3c9c837589e8757d26982cf39bafca6e6d744627d711c9",
+      "captured_file_mtime": "2026-08-19T11:06:11.278Z"
+    },
+    {
+      "name": "league_info.raw.json",
+      "bytes": 71046,
+      "sha256": "5c25974ade49786adf4e981ce09b4e5ae5f222446830e78269b547147c3e22c9",
+      "captured_file_mtime": "2026-08-19T11:06:10.988Z"
+    },
+    {
+      "name": "player_ids.raw.json",
+      "bytes": 73517,
+      "sha256": "e7fe35472ea62346c6abd593b337414708bbaf4f2d7c3524bb1505522c52dc09",
+      "captured_file_mtime": "2026-08-19T11:06:31.692Z"
+    },
+    {
+      "name": "standings.raw.json",
+      "bytes": 1093,
+      "sha256": "fed5dfb316caad5507b63144ba1178437b651017f8fbe403f552890de6548987",
+      "captured_file_mtime": "2026-08-19T11:06:11.850Z"
+    },
+    {
+      "name": "team_rosters.raw.json",
+      "bytes": 660,
+      "sha256": "6500e0d69967a5bbe9f009e0a302c7269f1965390b450d3d9cd17a2476913756",
+      "captured_file_mtime": "2026-08-19T11:06:11.561Z"
+    }
+  ],
+  "blockers": [
+    "The public league responses expose settings, teams, player eligibility/status, ADP and empty pre-draft rosters, but not Fantrax historical player statistics.",
+    "Fantrax player IDs are platform identifiers; this response includes Rotowire IDs only for some players and no Opta identifiers, so an external identity crosswalk is still required for exact Opta joins.",
+    "getDraftPicks exposes the draft order, not live selected-player results before the draft starts. Live draft data should be refreshed only when needed and any endpoint must be validated at that time."
+  ]
+}

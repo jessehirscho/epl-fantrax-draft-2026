@@ -1,0 +1,19 @@
+{
+  "fetched_at_utc": "2026-08-19T11:08:14.080344+00:00",
+  "competition": "Premier League",
+  "competition_id": 8,
+  "season": "2025/26",
+  "season_id": 2025,
+  "source": "https://sdp-prem-prod.premier-league-prod.pulselive.com/api/v3/competitions/8/seasons/2025/players/stats/leaderboard",
+  "pages": 6,
+  "rows": 537,
+  "request_urls": [
+    "https://sdp-prem-prod.premier-league-prod.pulselive.com/api/v3/competitions/8/seasons/2025/players/stats/leaderboard?_sort=time_played%3Adesc&_limit=100",
+    "https://sdp-prem-prod.premier-league-prod.pulselive.com/api/v3/competitions/8/seasons/2025/players/stats/leaderboard?_sort=time_played%3Adesc&_limit=100&_next=eyJjb21wZXRpdGlvbl9pZCI6ICI4IiwgInBsYXllcl9pZCI6ICI2MTI1NiIsICJzZWFzb25faWQiOiAiMjAyNSJ9X197Il9saSI6IFsyNTg4LjBdfQ",
+    "https://sdp-prem-prod.premier-league-prod.pulselive.com/api/v3/competitions/8/seasons/2025/players/stats/leaderboard?_sort=time_played%3Adesc&_limit=100&_next=eyJjb21wZXRpdGlvbl9pZCI6ICI4IiwgInBsYXllcl9pZCI6ICI0NDk4NzEiLCAic2Vhc29uX2lkIjogIjIwMjUifV9feyJfbGkiOiBbMTc2NC4wXX0",
+    "https://sdp-prem-prod.premier-league-prod.pulselive.com/api/v3/competitions/8/seasons/2025/players/stats/leaderboard?_sort=time_played%3Adesc&_limit=100&_next=eyJjb21wZXRpdGlvbl9pZCI6ICI4IiwgInBsYXllcl9pZCI6ICI1MTY5MzkiLCAic2Vhc29uX2lkIjogIjIwMjUifV9feyJfbGkiOiBbMTEwMS4wXX0",
+    "https://sdp-prem-prod.premier-league-prod.pulselive.com/api/v3/competitions/8/seasons/2025/players/stats/leaderboard?_sort=time_played%3Adesc&_limit=100&_next=eyJjb21wZXRpdGlvbl9pZCI6ICI4IiwgInBsYXllcl9pZCI6ICIyMTU3MTEiLCAic2Vhc29uX2lkIjogIjIwMjUifV9feyJfbGkiOiBbNDUyLjBdfQ",
+    "https://sdp-prem-prod.premier-league-prod.pulselive.com/api/v3/competitions/8/seasons/2025/players/stats/leaderboard?_sort=time_played%3Adesc&_limit=100&_next=eyJjb21wZXRpdGlvbl9pZCI6ICI4IiwgInBsYXllcl9pZCI6ICI0OTEwMDciLCAic2Vhc29uX2lkIjogIjIwMjUifV9feyJfbGkiOiBbMjYuMF19"
+  ],
+  "note": "Public, undocumented Premier League website endpoint backed by Opta; personal draft analysis only."
+}

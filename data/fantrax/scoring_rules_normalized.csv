@@ -1,0 +1,44 @@
+group_code,group_name,stat_code,stat_name,stat_id,points_per_event,cumulative,position_scope
+SOCCER_GOALIE,Goalkeeper,KP,Key Passes (Assists on Shots),6002,2,true,Default
+SOCCER_GOALIE,Goalkeeper,AER,Aerials Won,6007,1,true,Default
+SOCCER_GOALIE,Goalkeeper,CLR,Effective Clearances,6016,0.5,true,Default
+SOCCER_GOALIE,Goalkeeper,CoS,Successful Dribbles (Contests Succeeded),6019,1,true,Default
+SOCCER_GOALIE,Goalkeeper,G,Goals,6090,25,true,Default
+SOCCER_GOALIE,Goalkeeper,OG,Own Goals,6105,-3,true,Default
+SOCCER_GOALIE,Goalkeeper,Int,Interceptions,6108,1,true,Default
+SOCCER_GOALIE,Goalkeeper,GA,Goals Against,6112,-2,true,Default
+SOCCER_GOALIE,Goalkeeper,HCS,High Claims Succeeded,6116,0.5,true,Default
+SOCCER_GOALIE,Goalkeeper,PKS,Penalty Kick Saves,6170,5,true,Default
+SOCCER_GOALIE,Goalkeeper,Pu,Punches,6185,0.5,true,Default
+SOCCER_GOALIE,Goalkeeper,RC,Red Cards,6190,-7,true,Default
+SOCCER_GOALIE,Goalkeeper,Sv,Saves,6200,2,true,Default
+SOCCER_GOALIE,Goalkeeper,SOT,Shots on Target,6230,5,true,Default
+SOCCER_GOALIE,Goalkeeper,CS,Clean Sheets,6250,6,true,Default
+SOCCER_GOALIE,Goalkeeper,TkWI,Tackles Won + Interceptions,625a,1,true,Default
+SOCCER_GOALIE,Goalkeeper,Sm,Smothers,6268,0.5,true,Default
+SOCCER_GOALIE,Goalkeeper,YC,Yellow Cards,6280,-1,true,Default
+SOCCER_GOALIE,Goalkeeper,AT,Assists (Total),6362,10,true,Default
+SOCCER_NON_GOALIE,Outfielder,KP,Key Passes (Assists on Shots),6002,2,true,Default
+SOCCER_NON_GOALIE,Outfielder,AER,Aerials Won,6007,1,true,Default
+SOCCER_NON_GOALIE,Outfielder,BC,Blocked Crosses,6008,0.5,true,Default
+SOCCER_NON_GOALIE,Outfielder,BS,Blocked Shots,6009,1,true,Default
+SOCCER_NON_GOALIE,Outfielder,CLR,Effective Clearances,6016,0.5,true,Default
+SOCCER_NON_GOALIE,Outfielder,CoS,Successful Dribbles (Contests Succeeded),6019,1,true,Default
+SOCCER_NON_GOALIE,Outfielder,ACNC,Accurate Crosses (No Corners),6029,1,true,Default
+SOCCER_NON_GOALIE,Outfielder,DIS,Dispossessed,6039,-0.25,true,Default
+SOCCER_NON_GOALIE,Outfielder,FS,Fouls Suffered,6050,0.25,true,Default
+SOCCER_NON_GOALIE,Outfielder,G,Goals,6090,8,true,Default
+SOCCER_NON_GOALIE,Outfielder,GAD,Goals Against Defenders ,6102,-1.5,true,Default
+SOCCER_NON_GOALIE,Outfielder,OG,Own Goals,6105,-3,true,Default
+SOCCER_NON_GOALIE,Outfielder,Int,Interceptions,6108,1,true,Default
+SOCCER_NON_GOALIE,Outfielder,PKD,Penalty Kicks Drawn,6175,3,true,Default
+SOCCER_NON_GOALIE,Outfielder,RC,Red Cards,6190,-7,true,Default
+SOCCER_NON_GOALIE,Outfielder,SB,Shots Blocked,6215,1,true,Default
+SOCCER_NON_GOALIE,Outfielder,SOP,Shots off the Post,6220,1,true,Default
+SOCCER_NON_GOALIE,Outfielder,SOT,Shots on Target,6230,2,true,Default
+SOCCER_NON_GOALIE,Outfielder,CSD,Clean Sheets for Defenders,6255,6,true,Default
+SOCCER_NON_GOALIE,Outfielder,TkW,Tackles Won,6256,1,true,Default
+SOCCER_NON_GOALIE,Outfielder,CSM,Clean Sheets for Midfielders,6258,2,true,Default
+SOCCER_NON_GOALIE,Outfielder,YC,Yellow Cards,6280,-1,true,Default
+SOCCER_NON_GOALIE,Outfielder,PKM,Penalty Kicks Missed,6332,-3,true,Default
+SOCCER_NON_GOALIE,Outfielder,AT,Assists (Total),6362,6,true,Default

@@ -38,7 +38,7 @@ Optional live mode: run `python3 live_server.py`, then paste `console_poller.js`
 
 ## Caveats — read before reusing
 
-- **`data/` is gitignored.** It held one specific private league's rosters, draft order and scraped pulls. Re-run `fetch_opta.py` and export your own Fantrax data to regenerate it; the build scripts will not run against an empty `data/`.
+- **Most of `data/` is committed, but not all of it.** The scraped Opta/Premier League pulls and Fantrax's global player, ADP and scoring-rule data are included, so both data inputs `build_emergency_rankings.py` reads are present. It still needs the projection workbook noted below, which is not in the repo. Six files identifying the other managers in the private league — team names, draft slots, rosters, standings — are gitignored and stay local. Nothing in the modelling pipeline reads them.
 - **Hardcoded paths.** `build_emergency_rankings.py` and `build_draft_board_html.py` contain absolute `/Users/jesse/...` paths, and the rankings build expects a projection workbook in `~/Downloads`. Edit the constants at the top of each file before running.
 - **League IDs are placeholders.** Anywhere you see `YOUR_LEAGUE_ID`, substitute your own.
 - **The Opta endpoint is undocumented.** It's Opta-backed but unofficial and can change or disappear. Its historical reconstruction is a cross-check, not an exact Fantrax total: across 103 reconciled players it correlated 0.988 with captured league totals, mean absolute difference ~25 points.

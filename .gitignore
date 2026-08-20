@@ -1,6 +1,12 @@
-# League-specific source data (Fantrax rosters, draft order, scraped Opta pulls).
-# Regenerate locally — see README.
-data/
+# Scraped Opta/PL data and Fantrax's global player+ADP data are committed.
+# These six files are the ones that identify the other managers in the league —
+# team names, draft slots, rosters and standings. Keep them local.
+data/fantrax/draft_order.csv
+data/fantrax/teams_normalized.csv
+data/fantrax/league_info.raw.json
+data/fantrax/standings.raw.json
+data/fantrax/team_rosters.raw.json
+data/sol/fantrax_league.json
 
 # Live draft state written by live_server.py
 outputs/live_state.json
